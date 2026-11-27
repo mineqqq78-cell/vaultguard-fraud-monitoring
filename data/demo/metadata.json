@@ -1,0 +1,17 @@
+{
+  "source": {
+    "dataset": "ealaxi/paysim1",
+    "source_url": "https://www.kaggle.com/datasets/ealaxi/paysim1",
+    "download_endpoint": "https://www.kaggle.com/api/v1/datasets/download/ealaxi/paysim1",
+    "file": "PS_20174392719_1491204439457_log.csv",
+    "bytes": 493534783,
+    "sha256": "16910f90577b0d981bf8ff289714510bb89bc71bff7d3f220f024e287e4eea6b",
+    "verified_at": "2026-10-15T03:24:18.857409+00:00",
+    "original_unchanged": true
+  },
+  "seed": 42,
+  "rows": 12000,
+  "fraud": 51,
+  "split": "test, dùng demo sau khóa mô hình",
+  "sampling": "uniform random key reservoir, không làm giàu tỷ lệ gian lận"
+}
