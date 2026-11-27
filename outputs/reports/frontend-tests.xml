@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="14" failures="0" errors="0" time="13.6676756">
+    <testsuite name="src/tests/app.test.tsx" timestamp="2026-11-26T21:59:08.802Z" hostname="jarvis" tests="14" failures="0" errors="0" skipped="0" time="13.6676756">
+        <testcase classname="src/tests/app.test.tsx" name="Các tương tác React với hợp đồng API &gt; ẩn/hiện mật khẩu và đăng nhập đúng trường" time="0.7547737">
+        </testcase>
+        <testcase classname="src/tests/app.test.tsx" name="Các tương tác React với hợp đồng API &gt; hiện lỗi đăng nhập và cho phép thử lại" time="0.2662865">
+        </testcase>
+        <testcase classname="src/tests/app.test.tsx" name="Các tương tác React với hợp đồng API &gt; dashboard hiển thị số giao dịch lấy từ API" time="0.672288">
+        </testcase>
+        <testcase classname="src/tests/app.test.tsx" name="Các tương tác React với hợp đồng API &gt; điều hướng đến mọi trang đã triển khai" time="2.4945009">
+        </testcase>
+        <testcase classname="src/tests/app.test.tsx" name="Các tương tác React với hợp đồng API &gt; tìm kiếm ở header chuyển đến bộ lọc giao dịch" time="1.0024927">
+        </testcase>
+        <testcase classname="src/tests/app.test.tsx" name="Các tương tác React với hợp đồng API &gt; form phân tích gửi đầu vào, hiển thị kết quả và yếu tố ảnh hưởng" time="1.0351834">
+        </testcase>
+        <testcase classname="src/tests/app.test.tsx" name="Các tương tác React với hợp đồng API &gt; chỉnh sửa luật và ghi cấu hình qua API" time="0.9588533">
+        </testcase>
+        <testcase classname="src/tests/app.test.tsx" name="Các tương tác React với hợp đồng API &gt; tạo luật bằng điều kiện định sẵn" time="0.8969609">
+        </testcase>
+        <testcase classname="src/tests/app.test.tsx" name="Các tương tác React với hợp đồng API &gt; đổi theme và đăng xuất" time="0.6726268">
+        </testcase>
+        <testcase classname="src/tests/app.test.tsx" name="Các tương tác React với hợp đồng API &gt; nhập tệp CSV và gửi FormData" time="0.9278715">
+        </testcase>
+        <testcase classname="src/tests/app.test.tsx" name="Các tương tác React với hợp đồng API &gt; mở chi tiết giao dịch và hiển thị kết quả đã lưu" time="0.6604106">
+        </testcase>
+        <testcase classname="src/tests/app.test.tsx" name="Các tương tác React với hợp đồng API &gt; lưu trạng thái cảnh báo và ghi chú điều tra" time="1.454829">
+        </testcase>
+        <testcase classname="src/tests/app.test.tsx" name="Các tương tác React với hợp đồng API &gt; trợ lý AI mở khung chat, gửi câu hỏi và hiển thị phản hồi" time="1.04089">
+        </testcase>
+        <testcase classname="src/tests/app.test.tsx" name="Các tương tác React với hợp đồng API &gt; nút Hỏi AI ở chi tiết cảnh báo gửi ngữ cảnh alert_id" time="0.8263442">
+        </testcase>
+    </testsuite>
+</testsuites>

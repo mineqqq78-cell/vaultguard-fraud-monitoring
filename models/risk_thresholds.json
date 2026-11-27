@@ -1,0 +1,14 @@
+{
+  "logistic_regression": 0.00297834870280378,
+  "xgboost": 0.0012804436264559627,
+  "lightgbm": 0.0033472722562003375,
+  "hybrid": 0.20073342007001063,
+  "rule_based": 0.7,
+  "alpha": 0.5,
+  "best_model": "lightgbm",
+  "alert_budget_validation": 0.03,
+  "policy": "Tối đa recall, ngân sách <=3% trên phần validation chọn ngưỡng; hòa chọn precision cao hơn.",
+  "risk_high": 20.073342007001063,
+  "risk_critical": 90,
+  "risk_levels_note": "Cao nếu đạt ngưỡng cảnh báo validation; nghiêm trọng từ 90; trung bình từ 40 nếu chưa cảnh báo; còn lại thấp. Mức hiển thị là ưu tiên nghiệp vụ, không phải xác suất."
+}

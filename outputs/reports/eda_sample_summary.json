@@ -1,0 +1,8 @@
+{
+  "rows": 80000,
+  "seed": 42,
+  "sample_duplicates": 0,
+  "memory_bytes": 19150804,
+  "full_dataset_rows": 6362620,
+  "sampling": "2500 mẫu/chunk 200000, thống kê phân bố mô tả từ mẫu không phải thống kê đầy đủ"
+}

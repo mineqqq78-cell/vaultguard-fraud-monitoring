@@ -1,0 +1,78 @@
+{
+  "rules": [
+    {
+      "code": "R001",
+      "name": "Giá trị giao dịch lớn",
+      "threshold": 1439749.5812000085,
+      "weight": 30,
+      "enabled": true,
+      "severity": "cao",
+      "version": 1,
+      "description": "So sánh ngưỡng từ tập train"
+    },
+    {
+      "code": "R002",
+      "name": "Tần suất giao dịch cao",
+      "threshold": 5.0,
+      "weight": 20,
+      "enabled": true,
+      "severity": "trung_binh",
+      "version": 1,
+      "description": "Chỉ tính trên các step trước, cửa sổ 24 step; cần lịch sử đủ mẫu"
+    },
+    {
+      "code": "R003",
+      "name": "Tổng giá trị gần đây tăng cao",
+      "threshold": 2879499.162400017,
+      "weight": 15,
+      "enabled": true,
+      "severity": "trung_binh",
+      "version": 1,
+      "description": "Chỉ tính trên các step trước, cửa sổ 24 step; cần lịch sử đủ mẫu"
+    },
+    {
+      "code": "R004",
+      "name": "Lệch giá trị giao dịch lịch sử",
+      "threshold": 5.0,
+      "weight": 20,
+      "enabled": true,
+      "severity": "trung_binh",
+      "version": 1,
+      "description": "Chỉ tính trên các step trước, cửa sổ 24 step; cần lịch sử đủ mẫu"
+    },
+    {
+      "code": "R005",
+      "name": "Nhiều tài khoản nhận",
+      "threshold": 5.0,
+      "weight": 15,
+      "enabled": true,
+      "severity": "trung_binh",
+      "version": 1,
+      "description": "Chỉ tính trên các step trước, cửa sổ 24 step; cần lịch sử đủ mẫu"
+    },
+    {
+      "code": "R006",
+      "name": "Chuyển tiền hoặc rút tiền giá trị lớn",
+      "threshold": 528617.18,
+      "weight": 40,
+      "enabled": true,
+      "severity": "cao",
+      "version": 1,
+      "description": "So sánh ngưỡng từ tập train"
+    },
+    {
+      "code": "R007",
+      "name": "Giờ giao dịch khác lịch sử",
+      "threshold": 4.0,
+      "weight": 10,
+      "enabled": true,
+      "severity": "trung_binh",
+      "version": 1,
+      "description": "Chỉ tính trên các step trước, cửa sổ 24 step; cần lịch sử đủ mẫu"
+    }
+  ],
+  "source": "Quantile mẫu train EDA, seed=42",
+  "amount_quantile": 0.99,
+  "sensitive_quantile": 0.9,
+  "historical_rules_evaluation": "không đủ dữ liệu; không kích hoạt"
+}

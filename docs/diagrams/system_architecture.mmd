@@ -1,0 +1,9 @@
+flowchart LR
+  U[Admin / Chuyên viên] --> R[React + Vite :5173]
+  R -->|REST / JWT qua proxy| F[FastAPI :8000]
+  F --> DB[(SQLite local / MySQL 8 cấu hình)]
+  F --> M[Model HDF5 nạp một lần]
+  F --> RE[Rule Engine có phiên bản]
+  N[main.ipynb / pipeline] --> M
+  N --> RP[Reports + Figures]
+  RP --> F

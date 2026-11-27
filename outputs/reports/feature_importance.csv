@@ -1,0 +1,12 @@
+feature,importance
+amount,1201.0
+day_index,781.0
+hour_cos,626.0
+hour_sin,604.0
+log_amount,592.0
+type_CASH_OUT,106.0
+type_TRANSFER,71.0
+is_merchant_destination,21.0
+type_CASH_IN,14.0
+type_PAYMENT,2.0
+type_DEBIT,0.0

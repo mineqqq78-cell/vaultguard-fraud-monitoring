@@ -1,0 +1,12 @@
+flowchart LR
+  A[Quản trị viên] --> U[Quản lý người dùng / phiên]
+  A --> C[Cấu hình luật / model / hệ thống]
+  A --> AU[Xem audit]
+  A --> T[Giám sát giao dịch]
+  F[Chuyên viên phân tích] --> T
+  F --> P[Phân tích đơn / batch / CSV]
+  F --> AL[Xác minh cảnh báo / ghi chú]
+  F --> E[Xem thống kê / báo cáo]
+  A --> P
+  A --> AL
+  A --> E

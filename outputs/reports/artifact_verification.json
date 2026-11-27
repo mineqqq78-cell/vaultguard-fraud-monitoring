@@ -1,0 +1,20 @@
+{
+  "logistic_regression": {
+    "checksum": true,
+    "HDF5": true,
+    "rows": 1000,
+    "probability_valid": true
+  },
+  "xgboost": {
+    "checksum": true,
+    "HDF5": true,
+    "rows": 1000,
+    "probability_valid": true
+  },
+  "lightgbm": {
+    "checksum": true,
+    "HDF5": true,
+    "rows": 1000,
+    "probability_valid": true
+  }
+}

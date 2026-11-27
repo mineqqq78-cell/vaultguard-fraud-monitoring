@@ -1,0 +1,77 @@
+[
+  {
+    "file": "fraud_distribution.png",
+    "title": "Phân bố nhãn trên toàn bộ PaySim",
+    "comment": "Gian lận chiếm 0.1291%; accuracy cần được đọc cùng PR-AUC và recall."
+  },
+  {
+    "file": "class_percentages.png",
+    "title": "Tỷ lệ hai lớp trên toàn bộ dữ liệu",
+    "comment": "Phân bố mất cân bằng; không cân bằng validation/test."
+  },
+  {
+    "file": "transaction_types.png",
+    "title": "Số giao dịch theo loại · toàn bộ dữ liệu",
+    "comment": "Tần suất loại giao dịch không đồng nghĩa xác suất gian lận."
+  },
+  {
+    "file": "fraud_by_transaction_type.png",
+    "title": "Gian lận theo loại · toàn bộ dữ liệu",
+    "comment": "Phân bố phản ánh cơ chế mô phỏng PaySim, không đại diện mọi hệ thống tài chính."
+  },
+  {
+    "file": "fraud_rate_by_type.png",
+    "title": "Tỷ lệ gian lận theo loại · toàn bộ dữ liệu",
+    "comment": "Tỷ lệ có điều kiện theo loại giúp so sánh các nhóm khác quy mô."
+  },
+  {
+    "file": "transaction_amount_distribution.png",
+    "title": "Phân bố số tiền · mẫu EDA",
+    "comment": "Phân bố lệch phải, giá trị lớn cần được giữ để phân tích."
+  },
+  {
+    "file": "amount_by_label.png",
+    "title": "So sánh giá trị theo nhãn · mẫu EDA",
+    "comment": "ECDF hỗ trợ so sánh hai lớp mất cân bằng, không suy luận nhân quả."
+  },
+  {
+    "file": "amount_boxplot.png",
+    "title": "Giá trị theo loại · mẫu EDA",
+    "comment": "Ẩn điểm ngoại lai chỉ để trình bày; không xóa khỏi dữ liệu."
+  },
+  {
+    "file": "log_amount_distribution.png",
+    "title": "Số tiền sau biến đổi log · mẫu EDA",
+    "comment": "Log giảm độ lệch của phân bố, được tạo thống nhất trong features.py."
+  },
+  {
+    "file": "transaction_timeline.png",
+    "title": "Lưu lượng theo thời gian · toàn bộ dữ liệu",
+    "comment": "Tần suất biến động theo step; phân chia ngẫu nhiên có thể quá lạc quan."
+  },
+  {
+    "file": "fraud_timeline.png",
+    "title": "Gian lận theo thời gian · toàn bộ dữ liệu",
+    "comment": "Đọc cùng lưu lượng để phân biệt số lượng và tỷ lệ gian lận."
+  },
+  {
+    "file": "numeric_correlation.png",
+    "title": "Tương quan biến số · mẫu EDA",
+    "comment": "Số dư và nhãn chỉ xuất hiện trong EDA, bị loại khỏi mô hình chính do nguy cơ rò rỉ."
+  },
+  {
+    "file": "hourly_distribution.png",
+    "title": "Giao dịch theo giờ mô phỏng · mẫu EDA",
+    "comment": "Giờ suy từ step, không phải timestamp thực hay múi giờ thực tế."
+  },
+  {
+    "file": "mean_median_amount.png",
+    "title": "Trung bình và trung vị · mẫu EDA",
+    "comment": "Khoảng cách trung bình và trung vị phản ánh mức lệch của số tiền."
+  },
+  {
+    "file": "flagged_fraud_baseline.png",
+    "title": "Đối chiếu cờ có sẵn · mẫu EDA",
+    "comment": "isFlaggedFraud chỉ dùng baseline; không được đưa vào đặc trưng dự đoán."
+  }
+]

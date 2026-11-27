@@ -1,0 +1,6 @@
+{
+  "measured_at": "2026-10-15T04:04:01.753556+00:00",
+  "total_gb": 16.98,
+  "available_gb": 3.56,
+  "decision": "FAST_MODE; FULL_MODE chưa chạy do RAM khả dụng thấp. Đây không phải đo peak RAM training."
+}

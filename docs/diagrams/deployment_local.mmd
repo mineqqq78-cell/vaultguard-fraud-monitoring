@@ -1,0 +1,8 @@
+flowchart LR
+  PC[Windows 10/11] --> N[Node + Vite localhost:5173]
+  PC --> P[Python 3.12 venv + Uvicorn localhost:8000]
+  N -->|Proxy /api| P
+  P --> S[(SQLite theo lựa chọn hiện tại)]
+  P -. DATABASE_URL .-> M[(MySQL 8 chưa kiểm thử)]
+  P --> H[models/*.h5]
+  J[Notebook CPU] --> H

@@ -1,0 +1,145 @@
+{
+  "version": "fast-2026-10-15T03270352",
+  "training": {
+    "xgboost": {
+      "search": [
+        {
+          "max_depth": 4,
+          "tuning_pr_auc": 0.33156239427689654
+        },
+        {
+          "max_depth": 6,
+          "tuning_pr_auc": 0.3289742708311013
+        }
+      ],
+      "selected_parameters": {
+        "objective": "binary:logistic",
+        "base_score": null,
+        "booster": null,
+        "callbacks": null,
+        "colsample_bylevel": null,
+        "colsample_bynode": null,
+        "colsample_bytree": 0.9,
+        "device": null,
+        "early_stopping_rounds": 25,
+        "enable_categorical": true,
+        "eval_metric": "aucpr",
+        "feature_types": null,
+        "feature_weights": null,
+        "gamma": null,
+        "grow_policy": null,
+        "importance_type": null,
+        "interaction_constraints": null,
+        "learning_rate": 0.06,
+        "max_bin": null,
+        "max_cat_threshold": null,
+        "max_cat_to_onehot": null,
+        "max_delta_step": null,
+        "max_depth": 4,
+        "max_leaves": null,
+        "min_child_weight": 5,
+        "missing": null,
+        "monotone_constraints": null,
+        "multi_strategy": null,
+        "n_estimators": 350,
+        "n_jobs": 2,
+        "num_parallel_tree": null,
+        "random_state": 42,
+        "reg_alpha": null,
+        "reg_lambda": 5,
+        "sampling_method": null,
+        "scale_pos_weight": 35.30362805500525,
+        "subsample": 0.85,
+        "tree_method": "hist",
+        "validate_parameters": null,
+        "verbosity": null
+      },
+      "roundtrip_max_abs_error": 0.0,
+      "training_seconds": 16.777486800001498,
+      "rows": 356741,
+      "calibration": {
+        "coef": 1.5105013847351074,
+        "intercept": -2.234572410583496,
+        "method": "Platt logit, validation calibration partition only"
+      },
+      "class_weight": "sqrt(negative/positive)=35.30363"
+    },
+    "lightgbm": {
+      "search": [
+        {
+          "max_depth": 4,
+          "tuning_pr_auc": 0.28786088549976746
+        },
+        {
+          "max_depth": 6,
+          "tuning_pr_auc": 0.07960220138763935
+        }
+      ],
+      "selected_parameters": {
+        "boosting_type": "gbdt",
+        "class_weight": null,
+        "colsample_bytree": 0.9,
+        "importance_type": "split",
+        "learning_rate": 0.06,
+        "max_depth": 4,
+        "min_child_samples": 40,
+        "min_child_weight": 0.001,
+        "min_split_gain": 0.0,
+        "n_estimators": 350,
+        "n_jobs": 2,
+        "num_leaves": 15,
+        "objective": "binary",
+        "random_state": 42,
+        "reg_alpha": 0.0,
+        "reg_lambda": 5,
+        "subsample": 0.85,
+        "subsample_for_bin": 200000,
+        "subsample_freq": 1,
+        "scale_pos_weight": 35.30362805500525,
+        "verbosity": -1
+      },
+      "roundtrip_max_abs_error": 0.0,
+      "training_seconds": 19.228465199999846,
+      "rows": 356741,
+      "calibration": {
+        "coef": 0.978367906692701,
+        "intercept": -3.0865961664911143,
+        "method": "Platt logit, validation calibration partition only"
+      },
+      "class_weight": "sqrt(negative/positive)=35.30363"
+    },
+    "logistic_regression": {
+      "roundtrip_max_abs_error": 1.8953095420881638e-07,
+      "training_seconds": 0.42334699999992154,
+      "rows": 356741,
+      "calibration": {
+        "coef": 0.6028345823287964,
+        "intercept": -6.461663246154785,
+        "method": "Platt logit, validation calibration partition only"
+      },
+      "class_weight": "balanced"
+    }
+  },
+  "environment": {
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0",
+    "h5py": "3.16.0"
+  },
+  "validation_parts": {
+    "tuning": {
+      "rows": 507255,
+      "fraud": 276
+    },
+    "calibration": {
+      "rows": 231714,
+      "fraud": 202
+    },
+    "selection": {
+      "rows": 241447,
+      "fraud": 86
+    }
+  }
+}

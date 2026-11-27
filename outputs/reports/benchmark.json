@@ -1,0 +1,46 @@
+{
+  "created_at": "2026-10-15T03:50:29.840824+00:00",
+  "environment": "Windows / CPU, local machine",
+  "inference_includes": "Native model + calibration, không gồm feature engineering/luật/DB/API",
+  "api_includes": "HTTP loopback + FastAPI JWT + SQLite queries + serialization; GET read-only",
+  "inference": {
+    "1": {
+      "median_ms": 0.06000000030326191,
+      "min_ms": 0.053499999921768904,
+      "runs": 5
+    },
+    "100": {
+      "median_ms": 0.5127000003994908,
+      "min_ms": 0.49000000035448465,
+      "runs": 5
+    },
+    "1000": {
+      "median_ms": 5.928700000367826,
+      "min_ms": 4.816900000150781,
+      "runs": 5
+    },
+    "12000": {
+      "median_ms": 58.429000000614906,
+      "min_ms": 56.685000001380104,
+      "runs": 5
+    }
+  },
+  "api": {
+    "/api/dashboard": {
+      "median_ms": 142.5257999999303,
+      "min_ms": 133.72180000078515,
+      "runs": 5
+    },
+    "/api/transactions?page=1&page_size=15": {
+      "median_ms": 9.561099999700673,
+      "min_ms": 8.183600000847946,
+      "runs": 5
+    },
+    "/api/transactions?type=TRANSFER&page_size=15": {
+      "median_ms": 7.948699998451048,
+      "min_ms": 7.485299998734263,
+      "runs": 5
+    }
+  },
+  "memory_rss_bytes": 206602240
+}

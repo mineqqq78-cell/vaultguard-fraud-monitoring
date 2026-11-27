@@ -1,0 +1,17 @@
+{
+  "samples": 128,
+  "output_space": "raw tree output trước calibration",
+  "mean_abs": {
+    "amount": 0.5432104803073383,
+    "log_amount": 0.7756360179240185,
+    "hour_sin": 1.1261857118401535,
+    "hour_cos": 0.36882493552734885,
+    "day_index": 0.1896461504860086,
+    "is_merchant_destination": 0.21825565751352488,
+    "type_CASH_IN": 0.1697364929585793,
+    "type_CASH_OUT": 1.7967866915351032,
+    "type_DEBIT": 0.0,
+    "type_PAYMENT": 0.026821806403373886,
+    "type_TRANSFER": 0.5683450240133017
+  }
+}

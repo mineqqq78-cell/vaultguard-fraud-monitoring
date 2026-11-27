@@ -1,0 +1,11 @@
+flowchart LR
+  I[Đầu vào] --> V[Validate]
+  V --> FE[Features dùng chung]
+  FE --> P[Xác suất ML hiệu chỉnh]
+  V --> H[Lịch sử step trước]
+  H --> R[Rule Engine]
+  P --> S[Điểm ưu tiên kết hợp]
+  R --> S
+  S --> DB[(Prediction + cấu hình + version)]
+  DB --> A[Cảnh báo nếu vượt ngưỡng]
+  A --> U[Chuyên viên xác minh]

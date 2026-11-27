@@ -1,0 +1,18 @@
+sequenceDiagram
+  actor U as Người dùng
+  participant R as React
+  participant A as FastAPI
+  participant M as Model HDF5
+  participant E as Rule Engine
+  participant D as Database
+  U->>R: Nhập giao dịch
+  R->>A: POST predict + JWT
+  A->>A: Validate / kiểm tra quyền
+  A->>D: Lấy lịch sử có step nhỏ hơn
+  A->>M: Features / predict / contributions
+  M-->>A: Xác suất đã hiệu chỉnh
+  A->>E: Giao dịch + lịch sử + cấu hình
+  E-->>A: Điểm luật + lý do
+  A->>D: Lưu transaction / prediction / alert / audit
+  A-->>R: Điểm ưu tiên + giải thích
+  R-->>U: Hiển thị kết quả

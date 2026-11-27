@@ -1,0 +1,11 @@
+error,type,count
+false_positive,CASH_IN,0
+false_positive,CASH_OUT,1523
+false_positive,DEBIT,0
+false_positive,PAYMENT,0
+false_positive,TRANSFER,14381
+false_negative,CASH_IN,0
+false_negative,CASH_OUT,1035
+false_negative,DEBIT,0
+false_negative,PAYMENT,0
+false_negative,TRANSFER,1090

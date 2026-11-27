@@ -1,0 +1,11 @@
+flowchart TD
+  A[Cảnh báo mới] --> B[Phân công chuyên viên]
+  B --> C[Đang xem xét]
+  C --> D{Cần thêm thông tin?}
+  D -->|Có| V[Cần xác minh]
+  V --> N[Thêm ghi chú]
+  N --> C
+  D -->|Không| R[Đã xử lý]
+  R --> F[Kết luận riêng: xác nhận / nhầm / chưa xác định]
+  F --> X[Đã đóng]
+  X --> H[Lưu history + audit]

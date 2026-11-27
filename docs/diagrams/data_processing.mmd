@@ -1,0 +1,9 @@
+flowchart LR
+  K[Kaggle PaySim] --> C[CSV gốc + SHA256]
+  C --> V[Kiểm tra schema / missing / invalid]
+  V --> S[Khóa ranh giới step]
+  S --> T[Train]
+  S --> VA[Validation]
+  S --> TE[Test giữ nguyên]
+  T --> A[FAST 8% hoặc FULL]
+  TE --> D[Mẫu demo 12.000 sau khóa]

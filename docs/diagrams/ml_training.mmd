@@ -1,0 +1,13 @@
+flowchart TD
+  T[Train features] --> L[Logistic Regression balanced]
+  T --> X[XGBoost histogram]
+  T --> G[LightGBM]
+  V1[Validation tuning] --> X
+  V1 --> G
+  L --> C[Platt calibration trên validation calibration]
+  X --> C
+  G --> C
+  C --> S[Chọn mô hình / alpha / ngưỡng trên validation selection]
+  S --> F[Đóng băng]
+  F --> E[Đánh giá test cuối]
+  F --> H[Native + HDF5 + manifest]
